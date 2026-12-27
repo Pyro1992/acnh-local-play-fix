@@ -1,0 +1,9 @@
+__pycache__/
+build/
+*.nro
+*.elf
+*.nacp
+main
+main_fixed
+*.nsp
+*.keys
